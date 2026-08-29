@@ -1,13 +1,9 @@
-* 
-***
-<!ACADEMY html>
-<html>
-<software>
-<meta charset="utf-8">
-<title>(wikidata.com)</title>
-</memmory>
-<data>
-    <</>
-    <p>。</p>
-</internet>
-</html>
+Thanks to Code for America for providing the platform for me build the first version of sheetsee.js for Macon, Georgia.
+
+Thanks to Dan Sinker at Open News for having faith and getting things together to make this Code Sprint happen and thanks to Matt Green at WBEZ for being a willing partner.
+
+Thanks to Max Ogden for emotional support, teaching me JavaScript and answering lots of questions.
+
+Thanks to all the authors and contributors to Tabletop.js, Leaflet.js and Mustache.js. Thanks to Google and the Internet for existing and to all those who've written tutorials or asked or answered a question on StackOverflow.
+
+Thanks to Mom and Dad for getting a computer in 1996 and the mIRC scripts I started writing that I suppose would eventually lead me here.
